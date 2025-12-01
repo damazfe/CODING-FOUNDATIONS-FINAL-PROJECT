@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #1e1f26;
+  color: white;
+  box-shadow: inset 0 0 60px 15px rgba(229, 225, 225, 0.15) ;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  color: #ffc600; /* Amarillo CodePen */
+  font-size: 0.80rem;
+  font-weight: 500;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #0f0f0f;
+  box-shadow: #957e7e;
+}
+
+
+
+.logo img {
+  height: 30px;
+  margin-right: 10px;
+}
+
+
+
+.dropdown-content a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  background-color: #282a36;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.nav-buttons .signup {
+  background-color: #04aa60;
+  color: black;
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  font-weight: bold;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+     font-weight: 75;
+
+}
+
+.hero-text span {
+  
+  font-weight: bold;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  color: #ccc;
+}
+
+.hero-buttons {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.buttons button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.green {
+  background-color: #04aa60;
+  color: black;
+  font-weight:regular;
+}
+
+.dark {
+  background-color: #333;
+  color: white;
+    font-weight: bold;
+
+}
+
+.hero p {
+  padding:10px;
+  font-size:2rem;
+ font-weight: 100;}
+
+.hero-image img {
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+  background-color: #141518;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 30px;
+  font-size: 0.95rem;
+  border-left: 1px solid #8e8f93; /* línea entre secciones */
+}
+
+.footer-links a:first-child {
+  border-left: none; /* no poner línea al inicio */
+}
+
+.footer-links strong {
+  font-weight: bold;
+}
